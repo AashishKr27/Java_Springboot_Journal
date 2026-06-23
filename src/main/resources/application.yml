@@ -1,0 +1,22 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/journaldb
+      database: journaldb
+      auto-index-creation: true
+
+  main:
+    allow-circular-references: true
+
+server:
+  port: 8080
+
+logging:
+  level:
+    five:
+      ashishkr:
+        journal:
+          service:
+            UserService:
+
+kind: Application
